@@ -1,0 +1,3 @@
+## TO LIST ALLL THE SERVICES RUNNING ON ANY PORT : 
+1. netstat -aon | findstr LISTENING
+
