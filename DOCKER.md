@@ -2,4 +2,4 @@
 
 docker pull mysql:latest
 
-docker exec -it 
+docker exec -it container-ID mysql -u root -p
